@@ -101,6 +101,7 @@ Here are some ideas to get you started:
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -133,6 +134,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
 | ------- |
