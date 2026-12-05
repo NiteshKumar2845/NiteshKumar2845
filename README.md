@@ -62,6 +62,7 @@ Here are some ideas to get you started:
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -70,6 +71,7 @@ Here are some ideas to get you started:
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
 | [0785-is-graph-bipartite](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0785-is-graph-bipartite) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
@@ -77,6 +79,7 @@ Here are some ideas to get you started:
 | ------- |
 | [0100-same-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0100-same-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
 | [0785-is-graph-bipartite](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0785-is-graph-bipartite) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -87,6 +90,7 @@ Here are some ideas to get you started:
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
 ## Union-Find
 |  |
 | ------- |
@@ -107,6 +111,7 @@ Here are some ideas to get you started:
 | [0242-valid-anagram](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
+| [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -208,6 +213,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
 ## Stack
 |  |
 | ------- |
@@ -220,4 +226,5 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
 <!---LeetCode Topics End-->
