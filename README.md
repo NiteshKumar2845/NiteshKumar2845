@@ -61,6 +61,7 @@ Here are some ideas to get you started:
 | [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -68,12 +69,14 @@ Here are some ideas to get you started:
 | [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0785-is-graph-bipartite) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0100-same-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0785-is-graph-bipartite) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -83,6 +86,7 @@ Here are some ideas to get you started:
 | [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
@@ -101,6 +105,7 @@ Here are some ideas to get you started:
 | [0003-longest-substring-without-repeating-characters](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0242-valid-anagram) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -211,4 +216,8 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
+## Design
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 <!---LeetCode Topics End-->
