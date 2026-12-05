@@ -101,6 +101,7 @@ Here are some ideas to get you started:
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
@@ -179,6 +180,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -197,4 +199,8 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
