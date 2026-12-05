@@ -58,12 +58,14 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0785-is-graph-bipartite) |
@@ -78,6 +80,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Union-Find
@@ -123,6 +126,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Sliding Window
 |  |
 | ------- |
@@ -203,4 +207,8 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3561-resulting-string-after-adjacent-removals) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
