@@ -12,7 +12,7 @@ public:
 
     // Encodes a tree to a single string.
     string serialize(TreeNode* root) {
-        if(!root) return "";
+        if(root == NULL) return "";
 
         string s = "";
         queue<TreeNode*> q;
@@ -21,8 +21,10 @@ public:
         while(!q.empty()) {
             TreeNode* curNode = q.front();
             q.pop();
+
             if(curNode == NULL) s.append("#,");
-            else s.append(to_string(curNode->val)+',');
+            else s.append(to_string(curNode->val) + ",");
+
             if(curNode != NULL) {
                 q.push(curNode->left);
                 q.push(curNode->right);
@@ -45,26 +47,26 @@ public:
         q.push(root);
 
         while(!q.empty()) {
-            TreeNode* node = q.front();
+            TreeNode* curNode = q.front();
             q.pop();
 
             getline(ss, str, ',');
             if(str == "#") {
-                node->left == NULL;
+                curNode->left = NULL;
             }
             else {
                 TreeNode* leftNode = new TreeNode(stoi(str));
-                node->left = leftNode;
+                curNode->left = leftNode;
                 q.push(leftNode);
             }
 
             getline(ss, str, ',');
             if(str == "#") {
-                node->right == NULL;
+                curNode->right = NULL;
             }
             else {
                 TreeNode* rightNode = new TreeNode(stoi(str));
-                node->right = rightNode;
+                curNode->right = rightNode;
                 q.push(rightNode);
             }
         }
