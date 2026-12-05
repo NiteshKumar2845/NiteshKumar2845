@@ -12,20 +12,27 @@
 class Solution {
 public:
 
-    int maxPath(TreeNode* node, int &maxi) {
+    int maxi;
+    int maxPath(TreeNode* node) {
         if(node == NULL) return 0;
 
-        int left = max(0, maxPath(node->left, maxi));
-        int right = max(0, maxPath(node->right, maxi));
+        int left = maxPath(node->left);
+        int right = maxPath(node->right);
 
-        maxi = max(maxi, left + right + node->val);
+        int neeche_hi_ans = left + right + node->val;
 
-        return max(left, right) + node->val;
+        int koi_ek_acha = max(left , right) + node->val;
+
+        int only_root_acha = node->val;
+
+        maxi = max({maxi, neeche_hi_ans, koi_ek_acha, only_root_acha});
+
+        return max(koi_ek_acha, only_root_acha);
     }
 
     int maxPathSum(TreeNode* root) {
-        int maxi = INT_MIN;
-        maxPath(root, maxi);
+        maxi = INT_MIN;
+        maxPath(root);
         return maxi;
     }
 };
