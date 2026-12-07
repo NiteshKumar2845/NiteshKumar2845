@@ -112,6 +112,7 @@ Here are some ideas to get you started:
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
 | [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -137,6 +138,7 @@ Here are some ideas to get you started:
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -198,6 +200,7 @@ Here are some ideas to get you started:
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Binary Lifting
 |  |
