@@ -23,6 +23,7 @@ Here are some ideas to get you started:
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0048-rotate-image) |
 | [0078-subsets](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -49,6 +50,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0048-rotate-image) |
+| [0079-word-search](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0079-word-search) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Bit Manipulation
 |  |
@@ -67,6 +69,7 @@ Here are some ideas to get you started:
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0100-same-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -109,6 +112,7 @@ Here are some ideas to get you started:
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
@@ -177,6 +181,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0078-subsets](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0079-word-search) |
 ## Prefix Sum
 |  |
 | ------- |
