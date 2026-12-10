@@ -22,6 +22,7 @@ Here are some ideas to get you started:
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -182,6 +183,7 @@ Here are some ideas to get you started:
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0079-word-search) |
 ## Prefix Sum
@@ -240,4 +242,8 @@ Here are some ideas to get you started:
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
