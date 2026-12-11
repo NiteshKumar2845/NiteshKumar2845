@@ -21,6 +21,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0047-permutations-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0078-subsets) |
@@ -128,6 +129,7 @@ Here are some ideas to get you started:
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0047-permutations-ii) |
 | [0242-valid-anagram](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -183,6 +185,7 @@ Here are some ideas to get you started:
 ## Backtracking
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0078-subsets) |
