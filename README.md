@@ -123,6 +123,7 @@ Here are some ideas to get you started:
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
 | [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
+| [1844-replace-all-digits-with-characters](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
