@@ -48,6 +48,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -259,4 +260,8 @@ Here are some ideas to get you started:
 | ------- |
 | [0051-n-queens](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0052-n-queens-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
