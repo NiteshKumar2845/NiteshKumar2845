@@ -53,6 +53,7 @@ Here are some ideas to get you started:
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -132,6 +133,7 @@ Here are some ideas to get you started:
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -221,6 +223,7 @@ Here are some ideas to get you started:
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
