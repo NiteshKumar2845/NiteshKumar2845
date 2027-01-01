@@ -216,6 +216,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0785-is-graph-bipartite) |
+| [1791-find-center-of-star-graph](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1791-find-center-of-star-graph) |
 ## Graph Coloring
 |  |
 | ------- |
