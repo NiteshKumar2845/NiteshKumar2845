@@ -155,6 +155,7 @@ Here are some ideas to get you started:
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Dynamic Programming
@@ -277,4 +278,8 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0014-longest-common-prefix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
