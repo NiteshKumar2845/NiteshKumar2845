@@ -117,6 +117,7 @@ Here are some ideas to get you started:
 | [0076-minimum-window-substring](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
+| [1796-second-largest-digit-in-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2295-replace-elements-in-an-array) |
 ## String
@@ -130,6 +131,7 @@ Here are some ideas to get you started:
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0424-longest-repeating-character-replacement) |
 | [0449-serialize-and-deserialize-bst](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/0449-serialize-and-deserialize-bst) |
+| [1796-second-largest-digit-in-a-string](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/NiteshKumar2845/NiteshKumar2845/tree/master/2053-kth-distinct-string-in-an-array) |
